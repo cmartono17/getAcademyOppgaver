@@ -1,0 +1,95 @@
+/* ================= ROOT VARIABLES ================= */
+:root {
+  /* Colors */
+  --color-body: #fff;
+  --color-text: #000;
+  --color-link: hsl(216, 89%, 36%);
+  --color-link-hover: hsl(216, 89%, 5%);
+  --color-primary-dark: hsl(226, 71%, 40%);
+  --color-primary-light: hsl(217, 91%, 60%);
+  --color-danger: hsl(0, 84%, 60%);
+  
+  /* Spacing */
+  --spacing-xs: 0.4rem;
+  --spacing-s: 0.8rem;
+  --spacing-m: 1.6rem;
+  --spacing-l: 2.4rem;
+
+  /* Typography */
+  --font-size-base: 1.6rem;
+  --font-size-l: 2rem;
+  --font-size-xl: 2.6rem;
+}
+
+/* ================= GLOBAL RESETS ================= */
+html, body {
+  font-family: sans-serif;
+  font-size: 62.5%;
+  margin: 0;
+  background-color: var(--color-body);
+  color: var(--color-text);
+}
+
+/* ================= HEADER ================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-m);
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-light));
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ================= NAVIGATION ================= */
+.header__nav-list {
+  display: flex;
+  gap: var(--spacing-l);
+  list-style: none;
+}
+
+.header__nav-link {
+  color: white;
+  padding: var(--spacing-s) var(--spacing-m);
+  transition: all 0.3s ease;
+}
+
+.header__nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ================= DROPDOWN MENUS ================= */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+}
+
+.dropdown-toggle:checked ~ .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  background: #eee;
+  padding: var(--spacing-m);
+}
+
+/* ================= CONTENT ================= */
+.main-section {
+  padding: var(--spacing-l);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: var(--spacing-m);
+  font-size: 1.4rem;
+}

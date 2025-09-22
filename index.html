@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header__nav-group">
+      <!-- Logo -->
+      <a href="#" class="header__logo" aria-label="Confluence Home">
+        <!-- Logo SVG -->
+        <svg width="24px" height="24px" viewBox="0 -5 256 256" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+          <!-- SVG paths ... -->
+        </svg>
+        Confluence
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <!-- Spaces Dropdown -->
+          <li class="header__nav-item">
+            <input type="checkbox" id="spaces-dropdown" class="dropdown-toggle">
+            <label for="spaces-dropdown" class="header__nav-link header__nav-dropdown">
+              Spaces
+              <span class="header__nav-arrow" aria-hidden="true">▼</span>
+            </label>
+            <div class="dropdown-menu">
+              <div class="dropdown-section">
+                <h4 class="dropdown-title">Recent Spaces</h4>
+                <a href="#" class="dropdown-item">🏢 Engineering Team</a>
+                <a href="#" class="dropdown-item">📊 Product Management</a>
+                <a href="#" class="dropdown-item">🎨 Design System</a>
+              </div>
+              <div class="dropdown-section">
+                <h4 class="dropdown-title">All Spaces</h4>
+                <a href="#" class="dropdown-item">📝 Documentation Hub</a>
+                <a href="#" class="dropdown-item">🚀 Marketing</a>
+                <a href="#" class="dropdown-item">💡 Innovation Lab</a>
+              </div>
+              <div class="dropdown-footer">
+                <a href="#" class="dropdown-link">View all spaces</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- People -->
+          <li>
+            <a href="#" class="header__nav-link">People</a>
+          </li>
+
+          <!-- Create Dropdown -->
+          <li class="header__nav-item">
+            <input type="checkbox" id="create-dropdown" class="dropdown-toggle">
+            <label for="create-dropdown" class="header__nav-link header__nav-link--active header__nav-button" aria-current="page">
+              Create
+              <span class="header__nav-arrow" aria-hidden="true">▼</span>
+            </label>
+            <div class="dropdown-menu dropdown-menu--create">
+              <div class="dropdown-section">
+                <a href="#" class="dropdown-item dropdown-item--primary">📄 Page</a>
+                <a href="#" class="dropdown-item dropdown-item--primary">📝 Blog post</a>
+                <a href="#" class="dropdown-item dropdown-item--primary">📋 Meeting notes</a>
+              </div>
+              <div class="dropdown-section">
+                <h4 class="dropdown-title">Project Management</h4>
+                <a href="#" class="dropdown-item">📁 Add project</a>
+                <a href="#" class="dropdown-item">🤝 Add meeting</a>
+                <a href="#" class="dropdown-item">🐛 Add issue</a>
+                <a href="#" class="dropdown-item">📊 Add report</a>
+              </div>
+              <div class="dropdown-section">
+                <h4 class="dropdown-title">Templates</h4>
+                <a href="#" class="dropdown-item">📋 Project plan</a>
+                <a href="#" class="dropdown-item">📈 Status report</a>
+                <a href="#" class="dropdown-item">🎯 Retrospective</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Header Actions -->
+    <div class="header__actions">
+      <!-- Search Bar -->
+      <form class="header__search" role="search">
+        <label for="header-search" class="sr-only">Search</label>
+        <div class="header__search-wrapper">
+          <span class="header__search-icon" aria-hidden="true">
+            <!-- Search Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.2-5.2a7.5 7.5 0 1 0-10.6-10.6 7.5 7.5 0 0 0 10.6 10.6Z"/>
+            </svg>
+          </span>
+          <input type="search" id="header-search" class="header__search-input" placeholder="Search" aria-label="Search Confluence">
+        </div>
+      </form>
+
+      <!-- Buttons (Help, Settings, Notifications, Profile) -->
+      <div class="header__buttons">
+        <!-- Help -->
+        <!-- Settings -->
+        <!-- Notifications -->
+        <!-- Profile -->
+      </div>
+
+      <!-- Hamburger (Mobile) -->
+      <button class="header__hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= MAIN LAYOUT ================= -->
+  <div class="main-grid">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav" aria-label="Sidebar Menu">
+        <ul class="sidebar-list">
+          <li><a href="#"><span class="sr-only">Home</span></a></li>
+          <li><a href="#" class="is-active"><span class="sr-only">Agenda</span></a></li>
+          <li><a href="#"><span class="sr-only">Quote</span></a></li>
+          <li><a href="#"><span class="sr-only">List</span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <main class="main-section">
+      <!-- Breadcrumb + App Menu -->
+      <div class="breadcrumb-appmeny">
+        <!-- Breadcrumb -->
+        <!-- App Menu -->
+      </div>
+
+      <!-- Content -->
+      <h1>2020-05-19 Meeting Notes</h1>
+      <p>Created by Rach Admin, last modified just a moment ago</p>
+
+      <!-- Agenda & Chart Section -->
+      <section class="section-container" aria-label="main container">
+        <!-- Agenda Column -->
+        <!-- Chart Column -->
+      </section>
+    </main>
+  </div>
+
+  <!-- ================= THEME TOGGLE ================= -->
+  <div class="theme-toggle">
+    <input type="checkbox" id="dark-mode" class="theme-toggle-input">
+    <label for="dark-mode" class="theme-toggle-label">🌙 Dark mode</label>
+  </div>
+
+  <!-- ================= MODALS ================= -->
+  <!-- Add Agenda Modal -->
+  <!-- Edit Agenda Modal -->
+  <!-- Delete Agenda Modal -->
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p></p>
+  </footer>
+</body>
+</html>
